@@ -279,24 +279,153 @@ nav {
 }
 
 @media (max-width: 768px) {
+  /* Compact, crisp section spacing */
   .content-section {
-    padding: 48px 16px 32px !important;
-    scroll-margin-top: 72px;
+    padding: 36px 14px 24px !important;
+    scroll-margin-top: 64px;
   }
 
   #home.content-section {
-    padding-top: 86px !important;
-    padding-bottom: 32px !important;
+    padding-top: 76px !important;
+    padding-bottom: 24px !important;
   }
 
+  /* Compact Navbar */
+  nav {
+    padding: 10px 16px !important;
+  }
+
+  nav .logo {
+    font-size: 20px !important;
+  }
+
+  /* Compact Section Headers */
   .section-header {
-    margin-bottom: 24px !important;
+    margin-bottom: 18px !important;
   }
 
+  .section-header h5 {
+    font-size: 11px !important;
+    letter-spacing: 2px !important;
+    margin-bottom: 4px !important;
+  }
+
+  .section-header h1 {
+    font-size: 24px !important;
+    line-height: 1.2 !important;
+  }
+
+  .section-header p {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    margin-top: 6px !important;
+  }
+
+  /* Compact Hero */
+  .hero {
+    gap: 18px !important;
+    padding: 6px 0 10px !important;
+  }
+
+  .hero-left h3 {
+    font-size: 15px !important;
+    margin-bottom: 4px !important;
+  }
+
+  .hero-left h1 {
+    font-size: 30px !important;
+    line-height: 1.15 !important;
+  }
+
+  .hero-left h2 {
+    font-size: 17px !important;
+    min-height: 26px !important;
+    margin: 6px 0 !important;
+  }
+
+  .hero-left p {
+    font-size: 13px !important;
+    line-height: 1.55 !important;
+    margin-bottom: 14px !important;
+  }
+
+  .hero-buttons {
+    gap: 10px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .hero-buttons .btn,
+  .about-buttons .btn,
+  .resume-download .btn {
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    border-radius: 10px !important;
+  }
+
+  .social-icons {
+    gap: 10px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .social-icons a {
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 16px !important;
+  }
+
+  .hero-stats {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .hero-stats .stat {
+    padding: 10px 8px !important;
+    border-radius: 12px !important;
+  }
+
+  .hero-stats .stat h2 {
+    font-size: 19px !important;
+  }
+
+  .hero-stats .stat p {
+    font-size: 11px !important;
+  }
+
+  .profile-frame {
+    width: 176px !important;
+    height: 176px !important;
+    margin: 0 auto !important;
+  }
+
+  .profile-frame img {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  /* Compact Grids */
   .highlight-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 14px !important;
-    margin-top: 24px !important;
+    gap: 10px !important;
+    margin-top: 18px !important;
+  }
+
+  .highlight-card {
+    padding: 14px 10px !important;
+    border-radius: 14px !important;
+  }
+
+  .highlight-card i {
+    font-size: 22px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .highlight-card h2 {
+    font-size: 20px !important;
+  }
+
+  .highlight-card p {
+    font-size: 11.5px !important;
   }
 
   .services-grid,
@@ -306,16 +435,111 @@ nav {
   .experience-grid,
   .resume-wrapper {
     grid-template-columns: 1fr !important;
-    gap: 16px !important;
+    gap: 12px !important;
   }
 
   .certificate-grid {
-    gap: 14px !important;
+    gap: 10px !important;
   }
 
   .certificate-grid .certificate-card {
     flex: 1 1 100%;
     max-width: 100%;
+    padding: 14px 14px !important;
+  }
+
+  /* Compact Card Surfaces & Typography */
+  .glass-card,
+  .profile-card,
+  .project-card,
+  .experience-card,
+  .skill-card,
+  .service-card,
+  .leadership-card,
+  .timeline-card,
+  .contact-card,
+  .contact-form-card,
+  .journey-content {
+    padding: 16px 14px !important;
+    border-radius: 14px !important;
+    border-color: rgba(139, 92, 246, 0.25) !important;
+  }
+
+  .glass-card h2,
+  .service-card h2,
+  .project-card h2,
+  .experience-card h2,
+  .timeline-card h2,
+  .certificate-card h2,
+  .contact-form-card h2 {
+    font-size: 17px !important;
+    line-height: 1.3 !important;
+    margin-bottom: 6px !important;
+  }
+
+  .skill-card-header h3,
+  .leadership-content h3,
+  .experience-card h3,
+  .timeline-card h3,
+  .contact-card h3 {
+    font-size: 15px !important;
+  }
+
+  .glass-card p,
+  .service-card p,
+  .project-card p,
+  .leadership-content p,
+  .certificate-card p,
+  .journey-content p,
+  .timeline-card p,
+  .contact-card p,
+  .contact-card a,
+  .contact-form-card p,
+  .experience-card li {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    color: #d1d9e6 !important;
+  }
+
+  .service-icon,
+  .skill-icon-box,
+  .project-icon-box,
+  .leadership-icon {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 17px !important;
+    border-radius: 10px !important;
+  }
+
+  .skill-badge,
+  .project-tech-badges span,
+  .project-tag,
+  .leadership-tag {
+    padding: 4px 9px !important;
+    font-size: 11px !important;
+  }
+
+  .project-features li {
+    font-size: 12.5px !important;
+    margin-bottom: 5px !important;
+  }
+
+  .project-btn,
+  .project-btn-outline,
+  .experience-cert-btn {
+    padding: 8px 13px !important;
+    font-size: 12.5px !important;
+    border-radius: 10px !important;
+  }
+
+  .profile-top img {
+    width: 110px !important;
+    height: 110px !important;
+  }
+
+  .profile-info div {
+    font-size: 13px !important;
+    padding: 6px 0 !important;
   }
 
   /* Prevent infinite CSS animations from eating mobile frame budget during scroll */
@@ -325,32 +549,65 @@ nav {
     animation: none !important;
   }
 
-  /* Ensure mobile bottom dock never covers footer content */
+  /* Compact Footer & Bottom Dock */
   footer {
-    padding: 32px 16px 96px !important;
+    padding: 22px 14px 80px !important;
   }
 
-  /* Position floating buttons cleanly above the mobile bottom nav dock */
-  .floating-resume,
-  #topBtn {
-    bottom: 84px !important;
+  footer .footer-logo {
+    font-size: 20px !important;
+  }
+
+  footer p {
+    font-size: 12px !important;
   }
 
   .mobile-bottom-nav {
-    border-top: 1px solid rgba(139, 92, 246, 0.22);
-    box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.45);
+    height: 56px !important;
+    padding: 4px 8px !important;
+    border-top: 1px solid rgba(139, 92, 246, 0.25);
+    box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .mobile-nav-item i {
+    font-size: 16px !important;
+  }
+
+  .mobile-nav-item span {
+    font-size: 10.5px !important;
   }
 
   .mobile-nav-item.active {
     color: #a78bfa;
   }
 
-  .glass-card,
-  .project-card,
-  .experience-card,
-  .skill-card,
-  .service-card,
-  .contact-form-card {
-    border-radius: 18px !important;
+  .floating-resume {
+    bottom: 68px !important;
+    right: 12px !important;
+    padding: 8px 12px !important;
+    font-size: 12px !important;
+  }
+
+  #topBtn {
+    bottom: 68px !important;
+    left: 12px !important;
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .content-section {
+    padding: 30px 12px 20px !important;
+  }
+
+  .hero-left h1 {
+    font-size: 26px !important;
+  }
+
+  .profile-frame {
+    width: 148px !important;
+    height: 148px !important;
   }
 }
