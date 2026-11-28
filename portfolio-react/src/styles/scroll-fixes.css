@@ -1,0 +1,106 @@
+/* ==========================================================
+   SCROLL GLITCH & MOBILE PERFORMANCE FIXES
+   ========================================================== */
+
+html {
+  scroll-behavior: auto; /* Smooth scrolling is handled in JS without fighting native scroll */
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+}
+
+/* Isolate background layers so they never cause repaint glitches on scroll */
+.aurora,
+#stars {
+  contain: strict;
+  pointer-events: none;
+}
+
+.aurora span {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+/* Remove permanent will-change from reveal elements to prevent GPU tile exhaustion */
+.reveal,
+.reveal-left,
+.reveal-right,
+.reveal-scale {
+  will-change: auto;
+}
+
+/* Isolate section layout/paint */
+.content-section {
+  contain: layout style;
+}
+
+/* Eliminate expensive backdrop-filter blur thrashing on scrolling cards */
+.glass-card,
+.profile-card,
+.highlight-card,
+.certificate-card,
+.leadership-card,
+.journey-content,
+.service-card,
+.skill-card,
+.timeline-card,
+.project-card,
+.experience-card,
+.contact-card,
+.contact-form-card,
+.social-card-item {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background-color: rgba(16, 20, 34, 0.88);
+}
+
+/* Cursor glow: GPU-composited transform, hidden on touch devices */
+.cursor-glow {
+  left: 0;
+  top: 0;
+  transform: translate3d(-500px, -500px, 0);
+  will-change: transform;
+}
+
+@media (pointer: coarse), (max-width: 768px) {
+  .cursor-glow {
+    display: none !important;
+  }
+
+  /* Keep fixed navbars fast and glitch-free on mobile GPUs */
+  nav,
+  #nav-links,
+  .mobile-bottom-nav {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: rgba(10, 12, 22, 0.96) !important;
+  }
+
+  /* Reduce heavy aurora blur on mobile to prevent scroll flicker */
+  .aurora span {
+    filter: blur(60px);
+    opacity: 0.22;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora span,
+  .profile-frame::before,
+  .floating-resume,
+  .loader-circle {
+    animation: none !important;
+  }
+
+  .reveal,
+  .reveal-left,
+  .reveal-right,
+  .reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
