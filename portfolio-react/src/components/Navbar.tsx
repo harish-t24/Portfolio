@@ -45,6 +45,16 @@ export function Navbar({ progress, isScrolled, activeSection }: NavbarProps) {
           Harish <span>T</span>
         </div>
 
+        <a
+          href="Harish_Resume.pdf"
+          download
+          className="mobile-top-resume"
+          aria-label="Download Resume"
+        >
+          <i className="fa-solid fa-file-arrow-down" />
+          <span>Resume</span>
+        </a>
+
         <div
           id="menu-toggle"
           className={menuOpen ? 'open' : ''}
