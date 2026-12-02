@@ -28,6 +28,7 @@ export interface CertificateItem {
   iconClass: string;
   title: string;
   description: string;
+  certificateUrl?: string;
 }
 
 export interface LeadershipItem {
@@ -35,16 +36,11 @@ export interface LeadershipItem {
   tag: string;
   title: string;
   description: string;
+  certificateUrl?: string;
 }
 
 export interface JourneyItem {
   year: string;
-  description: string;
-}
-
-export interface ServiceItem {
-  iconClass: string;
-  title: string;
   description: string;
 }
 
@@ -99,7 +95,6 @@ export interface ExperienceItem {
 export const NAV_ITEMS: NavItem[] = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
-  { id: 'services', label: 'Services' },
   { id: 'skills', label: 'Skills' },
   { id: 'education', label: 'Education' },
   { id: 'projects', label: 'Projects' },
@@ -178,31 +173,37 @@ export const CERTIFICATES: CertificateItem[] = [
     iconClass: 'fa-solid fa-brain',
     title: 'Artificial Intelligence: Concepts and Techniques',
     description: 'NPTEL (Elite + Silver) with Score 76% and 4 Credits • October 2026',
+    certificateUrl: 'NPTEL Artificial Intelligence.pdf',
   },
   {
     iconClass: 'fas fa-cloud',
     title: 'Cloud Computing',
     description: 'NPTEL (Elite) with Score 66% and 4 Credits • April 2026',
+    certificateUrl: 'NPTEL cloud computing.pdf',
   },
   {
     iconClass: 'fas fa-award',
     title: 'Python for Data Science',
     description: 'NPTEL (Elite + Silver) with Score 75% and 2 Credits • July 2025',
+    certificateUrl: 'NPTEL python for data science.pdf',
   },
   {
     iconClass: 'fa-solid fa-database',
     title: 'PHP & MySQL Training',
     description: 'Spoken Tutorial, IIT Bombay (66.67% / 4 Credits) • April 2025',
+    certificateUrl: 'HARISH-T-mysql-Participant-Certificate (1) (1).pdf',
   },
   {
     iconClass: 'fa-brands fa-java',
     title: 'Java Training',
     description: 'Spoken Tutorial, IIT Bombay (92.5% / 4 Credits) • Nov 2024',
+    certificateUrl: 'HARISH-T-java-Participant-Certificate (1) (2).pdf',
   },
   {
     iconClass: 'fa-brands fa-python',
     title: 'Python Certification',
     description: 'GUVI Certification • Nov 2024',
+    certificateUrl: 'Harish guvi python certificate .png',
   },
   {
     iconClass: 'fa-solid fa-keyboard',
@@ -253,6 +254,7 @@ export const LEADERSHIP_ITEMS: LeadershipItem[] = [
     title: 'Personality Growth Webinar',
     description:
       'Attended professional development, communication, and leadership growth workshops.',
+    certificateUrl: 'Personal Growth Webinar Certificate.jpg',
   },
 ];
 
@@ -279,39 +281,6 @@ export const CAREER_JOURNEY: JourneyItem[] = [
     year: '2026',
     description:
       'Frontend Developer Internship at Shine Craft Technologies, NPTEL Cloud Computing & AI Certifications, and Internal Hackathon 2026.',
-  },
-];
-
-export const SERVICES: ServiceItem[] = [
-  {
-    iconClass: 'fas fa-code',
-    title: 'Frontend Development',
-    description: 'Responsive, Modern, Pixel Perfect, Interactive Websites with HTML, CSS, JS & React.',
-  },
-  {
-    iconClass: 'fas fa-server',
-    title: 'Backend Development',
-    description: 'Python, Flask, REST APIs, Secure Authentication, & Efficient Server Architecture.',
-  },
-  {
-    iconClass: 'fas fa-database',
-    title: 'Database Design',
-    description: 'MySQL, SQLite, MongoDB, Schema Optimization & CRUD Operations.',
-  },
-  {
-    iconClass: 'fas fa-cloud',
-    title: 'Cloud & DevOps',
-    description: 'AWS, Docker, Cloud Deployment, Hosting, & CI/CD Fundamentals.',
-  },
-  {
-    iconClass: 'fas fa-robot',
-    title: 'AI Applications',
-    description: 'Gemini AI, OpenAI Integration, Intelligent Chatbots & Process Automation.',
-  },
-  {
-    iconClass: 'fas fa-mobile-screen',
-    title: 'Responsive UI/UX Design',
-    description: 'Desktop, Tablet, & Mobile Friendly High-Performance Interfaces.',
   },
 ];
 

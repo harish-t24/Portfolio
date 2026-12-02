@@ -117,6 +117,17 @@ export function About() {
             <i className={cert.iconClass} />
             <h2>{cert.title}</h2>
             <p>{cert.description}</p>
+            {cert.certificateUrl ? (
+              <a
+                href={encodeURI(cert.certificateUrl)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-btn certificate-view-btn"
+              >
+                <i className="fa-solid fa-certificate" />
+                View Certificate
+              </a>
+            ) : null}
           </div>
         ))}
       </div>
@@ -139,6 +150,17 @@ export function About() {
               <span className="leadership-tag">{item.tag}</span>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
+              {item.certificateUrl ? (
+                <a
+                  href={encodeURI(item.certificateUrl)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-btn certificate-view-btn leadership-cert-btn"
+                >
+                  <i className="fa-solid fa-certificate" />
+                  View Certificate
+                </a>
+              ) : null}
             </div>
           </div>
         ))}

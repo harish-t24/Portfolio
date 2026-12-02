@@ -13,7 +13,6 @@ import { MobileBottomNav } from './components/MobileBottomNav';
 import { Navbar } from './components/Navbar';
 import { Projects } from './components/Projects';
 import { Resume } from './components/Resume';
-import { Services } from './components/Services';
 import { Skills } from './components/Skills';
 import { Toast } from './components/Toast';
 import { useScrollReveal } from './hooks/useScrollReveal';
@@ -51,7 +50,6 @@ export function App() {
       <main>
         <Hero />
         <About />
-        <Services />
         <Skills />
         <Education />
         <Projects />
